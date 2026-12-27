@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72" role="img" aria-label="Facundo Carrizo — Full-Stack Engineer — Buenos Aires, AR (UTC-3)">
+  <title>Facundo Carrizo — Full-Stack Engineer · Buenos Aires, AR (UTC-3)</title>
+  <defs>
+    <style>
+      .mono {
+        font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      }
+      .pulse {
+        animation: dotPulse 3.2s ease-in-out infinite;
+      }
+      @keyframes dotPulse {
+        0%, 100% { opacity: 0.3; }
+        50% { opacity: 0.08; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .pulse { animation: none; opacity: 0.18; }
+      }
+    </style>
+
+    <clipPath id="footer-clip">
+      <rect x="1" y="1" width="1198" height="70" rx="10" ry="10"/>
+    </clipPath>
+
+    <linearGradient id="bg-footer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FAF9F6"/>
+      <stop offset="50%" stop-color="#F8F7F4"/>
+      <stop offset="100%" stop-color="#F3F0EA"/>
+    </linearGradient>
+
+    <linearGradient id="top-edge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="dot-grid-sm" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.75" fill="#141413" fill-opacity="0.055"/>
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#footer-clip)">
+    <rect x="0" y="0" width="1200" height="72" fill="url(#bg-footer)"/>
+    <rect x="0" y="0" width="1200" height="72" fill="url(#dot-grid-sm)"/>
+    <line x1="60" y1="1.5" x2="1140" y2="1.5" stroke="url(#top-edge)" stroke-width="1"/>
+
+    <!-- Subtle emerald dot accent -->
+    <circle class="pulse" cx="44" cy="36" r="6.2" fill="#059669" opacity="0.2"/>
+    <circle cx="44" cy="36" r="2.8" fill="#059669"/>
+
+    <!-- Left editorial signature -->
+    <text class="mono" x="62" y="39.5" font-size="11" font-weight="500" letter-spacing="0.11em" fill="#4B4842" xml:space="preserve">FACUNDO CARRIZO  ·  FULL-STACK ENGINEER</text>
+
+    <!-- Minimal connecting hairline rule -->
+    <line x1="468" y1="36" x2="688" y2="36" stroke="#DDD8CE" stroke-width="1"/>
+    <rect x="576" y="34" width="4" height="4" transform="rotate(45 578 36)" fill="#141413" fill-opacity="0.18"/>
+
+    <!-- Right location & GitHub reference -->
+    <text class="mono" x="1156" y="39.5" text-anchor="end" font-size="11" font-weight="500" letter-spacing="0.11em" fill="#6E6A63" xml:space="preserve">BUENOS AIRES, AR (UTC-3)  ·  GITHUB.COM/FACUUD2</text>
+  </g>
+
+  <!-- Crisp Outer Hairline Frame -->
+  <rect x="1" y="1" width="1198" height="70" rx="10" ry="10" fill="none" stroke="#DDD8CE" stroke-width="1"/>
+</svg>

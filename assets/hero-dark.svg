@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Facundo Carrizo — Full-Stack Engineer and DevOps Lead">
+  <title>Facundo Carrizo — Full-Stack Engineer &amp; DevOps Lead</title>
+  <defs>
+    <style>
+      .sans {
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      }
+      .mono {
+        font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      }
+      .pulse {
+        animation: dotPulse 2.8s ease-in-out infinite;
+      }
+      @keyframes dotPulse {
+        0%, 100% { opacity: 0.48; }
+        50% { opacity: 0.12; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .pulse { animation: none; opacity: 0.28; }
+      }
+    </style>
+
+    <clipPath id="frame-clip">
+      <rect x="1" y="1" width="1198" height="298" rx="12" ry="12"/>
+    </clipPath>
+
+    <linearGradient id="bg-base" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0E13"/>
+      <stop offset="52%" stop-color="#090B0E"/>
+      <stop offset="100%" stop-color="#050505"/>
+    </linearGradient>
+
+    <radialGradient id="glow-tr" cx="84%" cy="22%" r="58%" fx="84%" fy="22%">
+      <stop offset="0%" stop-color="#141821" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#141821" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#090B0E" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glow-bl" cx="14%" cy="88%" r="50%" fx="14%" fy="88%">
+      <stop offset="0%" stop-color="#141821" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#050505" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glow-emerald" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="top-edge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E8E4DC" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#E8E4DC" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#E8E4DC" stop-opacity="0.26"/>
+      <stop offset="88%" stop-color="#E8E4DC" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#E8E4DC" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="title-ink" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F3F1EC"/>
+      <stop offset="100%" stop-color="#E2DDD3"/>
+    </linearGradient>
+
+    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.85" fill="#E8E4DC" fill-opacity="0.068"/>
+    </pattern>
+
+    <radialGradient id="dot-mask-grad" cx="76%" cy="46%" r="72%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="65%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.28"/>
+    </radialGradient>
+
+    <mask id="dot-mask">
+      <rect x="0" y="0" width="1200" height="300" fill="url(#dot-mask-grad)"/>
+    </mask>
+  </defs>
+
+  <g clip-path="url(#frame-clip)">
+    <!-- Base surface & atmospheric glows -->
+    <rect x="0" y="0" width="1200" height="300" fill="url(#bg-base)"/>
+    <rect x="0" y="0" width="1200" height="300" fill="url(#glow-tr)"/>
+    <rect x="0" y="0" width="1200" height="300" fill="url(#glow-bl)"/>
+    <ellipse cx="1050" cy="150" rx="190" ry="110" fill="url(#glow-emerald)" opacity="0.35"/>
+
+    <!-- Subtle editorial dot-grid texture -->
+    <rect x="0" y="0" width="1200" height="244" fill="url(#dot-grid)" mask="url(#dot-mask)"/>
+
+    <!-- Architectural horizontal drafting hairline -->
+    <line x1="0" y1="244" x2="1200" y2="244" stroke="#232730" stroke-width="1"/>
+    <!-- Recessed spec bar surface -->
+    <rect x="0" y="244" width="1200" height="56" fill="#11141A" fill-opacity="0.72"/>
+    <line x1="0" y1="244" x2="1200" y2="244" stroke="#232730" stroke-width="1"/>
+
+    <!-- Subtle top glass-edge highlight -->
+    <line x1="40" y1="1.5" x2="1160" y2="1.5" stroke="url(#top-edge)" stroke-width="1"/>
+
+    <!-- Understated right-side architectural reticle / drafting diagram -->
+    <g transform="translate(1050, 152)" fill="none">
+      <line x1="-112" y1="0" x2="112" y2="0" stroke="#232730" stroke-width="1" stroke-dasharray="3 5"/>
+      <line x1="0" y1="-78" x2="0" y2="78" stroke="#232730" stroke-width="1" stroke-dasharray="3 5"/>
+      <circle cx="0" cy="0" r="66" stroke="#232730" stroke-width="1"/>
+      <circle cx="0" cy="0" r="46" stroke="#E8E4DC" stroke-opacity="0.14" stroke-width="1"/>
+      <circle cx="0" cy="0" r="26" stroke="#232730" stroke-width="1" stroke-dasharray="2 4"/>
+      <!-- Precision orbital arcs -->
+      <path d="M -52 -41 A 66 66 0 0 1 18 -63.5" stroke="#E8E4DC" stroke-opacity="0.28" stroke-width="1.25"/>
+      <path d="M 48 45 A 66 66 0 0 1 -16 64" stroke="#34D399" stroke-opacity="0.45" stroke-width="1.25"/>
+      <!-- Cardinal tick marks -->
+      <line x1="0" y1="-71" x2="0" y2="-61" stroke="#8E95A2" stroke-opacity="0.55" stroke-width="1"/>
+      <line x1="0" y1="61" x2="0" y2="71" stroke="#8E95A2" stroke-opacity="0.55" stroke-width="1"/>
+      <line x1="-71" y1="0" x2="-61" y2="0" stroke="#8E95A2" stroke-opacity="0.55" stroke-width="1"/>
+      <line x1="61" y1="0" x2="71" y2="0" stroke="#8E95A2" stroke-opacity="0.55" stroke-width="1"/>
+      <!-- Inner diamond + emerald focal node -->
+      <polygon points="0,-10 10,0 0,10 -10,0" stroke="#E8E4DC" stroke-opacity="0.34" stroke-width="1"/>
+      <circle cx="0" cy="0" r="2.75" fill="#34D399" fill-opacity="0.9"/>
+      <circle cx="46" cy="0" r="2" fill="#E8E4DC" fill-opacity="0.5"/>
+    </g>
+
+    <!-- Corner registration marks (+) -->
+    <g stroke="#8E95A2" stroke-opacity="0.36" stroke-width="1" stroke-linecap="square">
+      <!-- Top-left -->
+      <line x1="18" y1="22" x2="26" y2="22"/>
+      <line x1="22" y1="18" x2="22" y2="26"/>
+      <!-- Top-right -->
+      <line x1="1174" y1="22" x2="1182" y2="22"/>
+      <line x1="1178" y1="18" x2="1178" y2="26"/>
+      <!-- Bottom-left -->
+      <line x1="18" y1="272" x2="26" y2="272"/>
+      <line x1="22" y1="268" x2="22" y2="276"/>
+      <!-- Bottom-right -->
+      <line x1="1174" y1="272" x2="1182" y2="272"/>
+      <line x1="1178" y1="268" x2="1178" y2="276"/>
+    </g>
+
+    <!-- Subtle vertical editorial rail -->
+    <line x1="40" y1="36" x2="40" y2="224" stroke="#232730" stroke-width="1"/>
+
+    <!-- Top status pill -->
+    <g>
+      <rect x="56" y="34" width="396" height="28" rx="14" ry="14" fill="#11141A" stroke="#232730" stroke-width="1"/>
+      <circle class="pulse" cx="75" cy="48" r="6.5" fill="#34D399" opacity="0.28"/>
+      <circle cx="75" cy="48" r="3.2" fill="#34D399"/>
+      <text class="mono" x="90" y="51.5" font-size="10.2" font-weight="500" letter-spacing="0.09em" fill="#CFC9BC">FOLKODE · PASSO · BURZACO, BUENOS AIRES · UTC-3</text>
+    </g>
+
+    <!-- Top-right editorial index label -->
+    <g>
+      <line x1="990" y1="48" x2="1024" y2="48" stroke="#232730" stroke-width="1"/>
+      <text class="mono" x="1144" y="51.5" text-anchor="end" font-size="10.5" font-weight="500" letter-spacing="0.16em" fill="#8E95A2">01 // PROFILE</text>
+    </g>
+
+    <!-- Primary Editorial Title -->
+    <text class="sans" x="56" y="128" font-size="52" font-weight="700" letter-spacing="0.06em" fill="url(#title-ink)">FACUNDO CARRIZO</text>
+
+    <!-- Subtle Identity Subtitle -->
+    <text class="mono" x="57" y="156" font-size="12.5" font-weight="400" letter-spacing="0.04em" fill="#8E95A2">Facundo David Carrizo Lucero  ·  @Facuud2</text>
+
+    <!-- Short warm bone editorial divider -->
+    <line x1="57" y1="172" x2="105" y2="172" stroke="#E8E4DC" stroke-opacity="0.38" stroke-width="1.25"/>
+
+    <!-- Prominent Role Line -->
+    <text class="sans" x="56" y="199" font-size="20.5" font-weight="600" letter-spacing="0.015em" fill="#E8E4DC">Full-Stack Engineer &amp; DevOps Lead</text>
+
+    <!-- Descriptor Line -->
+    <text class="sans" x="56" y="224" font-size="14.5" font-weight="400" letter-spacing="0.01em" fill="#CFC9BC" fill-opacity="0.88">Building AI-powered web products, scalable backends &amp; custom Linux ecosystems</text>
+
+    <!-- Bottom Minimal Spec Bar -->
+    <g>
+      <text class="mono" x="56" y="275.5" font-size="10" font-weight="600" letter-spacing="0.18em" fill="#8E95A2">STACK</text>
+      <line x1="112" y1="264" x2="112" y2="280" stroke="#232730" stroke-width="1"/>
+      <text class="mono" x="128" y="275.5" font-size="11.5" font-weight="400" letter-spacing="0.03em" fill="#CFC9BC">TypeScript · Next.js · Go · Java Spring · PostgreSQL · Docker · n8n · Hyprland</text>
+
+      <!-- Subtle architectural ruler marks on right side of spec bar -->
+      <g stroke="#8E95A2" stroke-opacity="0.35" stroke-width="1">
+        <line x1="1084" y1="269" x2="1084" y2="275"/>
+        <line x1="1096" y1="267" x2="1096" y2="277"/>
+        <line x1="1108" y1="269" x2="1108" y2="275"/>
+        <line x1="1120" y1="269" x2="1120" y2="275"/>
+        <line x1="1132" y1="267" x2="1132" y2="277"/>
+      </g>
+      <rect x="1140" y="269" width="4" height="6" fill="#34D399" fill-opacity="0.85"/>
+    </g>
+  </g>
+
+  <!-- Crisp Outer Hairline Frame -->
+  <rect x="1" y="1" width="1198" height="298" rx="12" ry="12" fill="none" stroke="#232730" stroke-width="1"/>
+</svg>
